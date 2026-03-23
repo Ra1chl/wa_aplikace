@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kávový zápisník</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toast"></div>
+
+<div id="stranka-uzivatele">
+    <h1>Kávový zápisník</h1>
+    <p>Kdo jsi?</p>
+    <div id="seznam-uzivatelu">Načítám...</div>
+</div>
+
+<div id="stranka-napoje" style="display:none">
+    <div id="hlavicka">
+        <button onclick="goBack()">← Zpět</button>
+        <b id="jmeno-uzivatele"></b>
+        <button onclick="otevritHistorii()">Historie</button>
+    </div>
+    <h2>Co jsi dnes pil/a?</h2>
+    <div id="seznam-napoju"></div>
+    <p>Celkem: <b id="celkem">0</b></p>
+    <button id="tlacitko-ulozit" onclick="ulozit()" disabled>Uložit</button>
+</div>
+
+<div id="stranka-historie" style="display:none">
+    <div id="hlavicka">
+        <button onclick="zavritHistorii()">← Zpět</button>
+        <b>Historie</b>
+        <span></span>
+    </div>
+    <div id="prepinac-mesice">
+        <button onclick="predchoziMesic()">&#60;</button>
+        <span id="nazev-mesice"></span>
+        <button onclick="dalsiMesic()">&#62;</button>
+    </div>
+    <div id="obsah-historie">Načítám...</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
